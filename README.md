@@ -11,5 +11,3 @@ Practical C programs (Lab 1 to Lab 8) completed as part of the Programming in C 
 
 ## Instructions
 Download the required `.c` source files and compile/run them using a standard C compiler (e.g., GCC).
-```[cite: 6]
-
